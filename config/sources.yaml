@@ -1,0 +1,10 @@
+sources:
+  - name: fastapi
+    repo: https://github.com/fastapi/fastapi.git
+    docs_dir: docs/en/docs
+    version: latest
+
+  - name: langgraph
+    repo: https://github.com/langchain-ai/langgraph.git
+    docs_dir: docs/docs
+    version: latest
