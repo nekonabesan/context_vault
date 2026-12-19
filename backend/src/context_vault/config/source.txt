@@ -1,0 +1,69 @@
+# ==========================================
+# 1. 必須指定：言語・フロントエンド公式
+# ==========================================
+# Python 公式ドキュメント (CPython Doc - reStructuredText)
+https://github.com/python/cpython/tree/main/Doc
+
+# C++ 公式標準ドラフト (ISO C++ Draft - LaTeX)
+https://github.com/cplusplus/draft/tree/main/source
+
+# C++ Core Guidelines (Markdown - C++ベストプラクティス補完用)
+https://github.com/isocpp/CppCoreGuidelines/tree/master
+
+# TypeScript 公式ドキュメント (TypeScript Website - Markdown)
+https://github.com/microsoft/TypeScript-Website/tree/v2/packages/documentation/copy/en
+
+# React 公式ドキュメント (react.dev - Markdown)
+https://github.com/reactjs/react.dev/tree/main/src/content
+
+# ==========================================
+# 2. GNU ソフトウェア（コーディング・ビルド・運用環境構築）
+# ==========================================
+# Bash (シェルスクリプト・ジョブ制御・パラメータ展開)
+https://www.gnu.org/software/bash/manual/bash.html
+
+# GNU Make (Makefile 構文・自動変数・パターンルール)
+https://www.gnu.org/software/make/manual/make.html
+
+# GNU Coreutils (cp, mv, rm, chmod, sort, xargs 等の基本コマンド)
+https://www.gnu.org/software/coreutils/manual/coreutils.html
+
+# GNU Grep (正規表現・検索オプション)
+https://www.gnu.org/software/grep/manual/grep.html
+
+# GNU Sed (ストリームエディタ・テキスト置換)
+https://www.gnu.org/software/sed/manual/sed.html
+
+# GNU Awk / Gawk (テキスト処理・フィールド解析)
+https://www.gnu.org/software/gawk/manual/gawk.html
+
+# GNU Findutils (find, xargs, locate)
+https://www.gnu.org/software/findutils/manual/find.html
+
+# GNU Tar (アーカイブ作成・展開)
+https://www.gnu.org/software/tar/manual/tar.html
+
+# GNU Diffutils (diff, patch)
+https://www.gnu.org/software/diffutils/manual/diffutils.html
+
+# GNU GCC (C/C++ コンパイラオプション・警告・最適化)
+https://gcc.gnu.org/onlinedocs/gcc/Option-Summary.html
+
+# GNU GDB (デバッガコマンド・バックトレース・ブレークポイント)
+https://sourceware.org/gdb/current/onlinedocs/gdb.html/index.html
+
+# GNU Autoconf (ビルド設定スクリプト)
+https://www.gnu.org/software/autoconf/manual/autoconf.html
+
+# GNU Readline (キーバインド・履歴操作)
+https://www.gnu.org/software/readline/manual/readline.html
+
+# ==========================================
+# 3. 既存プロジェクト技術スタック
+# ==========================================
+https://github.com/pydantic/pydantic/tree/main/docs
+https://github.com/tiangolo/fastapi/tree/master/docs/en/docs
+https://github.com/langchain-ai/langgraph/tree/main/docs/docs
+https://github.com/astral-sh/uv/tree/main/docs
+https://github.com/astral-sh/ruff/tree/main/docs
+https://github.com/jlowin/fastmcp/tree/main/docs

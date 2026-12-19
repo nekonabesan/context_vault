@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Context Vault MCP
+#   Ignore directories containing database and search engine data for the Context Vault MCP server.
+
+postgres_data/
+qdrant_data/
